@@ -3,8 +3,7 @@
 ### 💻 AI & Machine Learning Enthusiast | Python Developer
 
 Welcome to my GitHub profile! I'm an aspiring developer passionate about Python, Artificial Intelligence, and Machine Learning. I enjoy learning new technologies and building projects that solve real-world problems.
-
-- 🔭 Currently working on: **Personal Stylist – AI/ML Project**
+- 🔭 Currently working on: **[Personal Stylist – AI/ML Project](https://github.com/sujalkhavare07-tech/personal-stylist)**
 - 🌱 Currently learning: **Python, Machine Learning and Artificial Intelligence**
 - 💡 Interested in: AI/ML applications and real-world problem solving
 - 🎯 Career Goal: To become a skilled AI/ML Developer.
